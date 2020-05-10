@@ -16,3 +16,13 @@ operator | name | allowable types | description
 `a:b:c:d ...` | compound ratio | `number` | *`:` is overloaded to allow for many `ratios` to be generated at once. for example, `4:5:6:7` returns a `list`: `'(5:4, 6:4, 7:4)`*
 `a hz` | hertz | `a: any [except ratio]` | *converts `a` to a `freq`. shorthand for `freq(a)`*
 `a c` | cents | `a: any` | *converts `a` to a value in `cents`. shorthand for `cents(a)`*
+
+### List Mapping
+For many functions/operators, if a `list` is given as the first argument, that function will map to each element in the `list`:
+- `fn('(a, b, c))` will evaluate to `'( fn(a), fn(b), fn(c) )`.
+- For example, `'(1, 2, 3) + 4` yields `'(5, 6, 7)`.
+
+### Elementwise List Operations
+Some functions/operators can take multiple `lists` of the same size as input and apply the function across the `lists`:
+- `fn('(a1, a2, a3), '(b1, b2, b3))` will evaluate to `'( fn(a1,b1), fn(a2,b2), fn(a3,b3) )`.
+- For example, `'(1, 2, 3) + '(4, 5, 6)` yields `'(5, 7, 9)`.
