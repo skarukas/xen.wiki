@@ -11,16 +11,16 @@ type | example
 `number` |  `1.10`
 `list`  |  `'(1, 2, 3, 4)`
 
-generally, math may be performed freely between all types
+Generally, math may be performed freely between all types
 using arithmetic operators (`+`, `-`, `*`, `/`, `%`). xen handles the 
 type conversions automatically behind the scenes.
 
-n.b. most operators work in pitch space. for example, adding
+N.B. most operators work in pitch space. For example, adding
 intervals corresponds to "stacking" them, no matter if they
 are frequency `ratios` or `et` (equal-tempered) intervals.
 
-the function `play()` may be used to play back notes, intervals,
-or even lists of intervals & interval structures such as `4:5:6:7`.
+The function `play()` may be used to play back notes, intervals,
+or even `lists` of intervals & interval structures such as `4:5:6:7`.
 
 xen also includes functions for analysis, such as `closest()`, which
 finds the closest `et` intervals for a given `ratio` and the closest 
