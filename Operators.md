@@ -13,5 +13,6 @@ operator | name | allowable types | description
 `#a` | unary hash | `a: any` | *converts `a` to an `et` with base 12. shorthand for `et(a)`*
 `a:b` | colon | `a: number` `b: number` | *returns the `ratio` of `a` to `b`. shorthand for `ratio(a, b)`*
 `:a` | unary colon | `a: any [except freq]` | *converts `a` to a nearby integer `ratio`. shorthand for `ratio(a)`*
+`a:b:c:d ...` | compound ratio | `number` | *`:` is overloaded to allow for many `ratios` to be generated at once. for example, `4:5:6:7` returns a `list`: `'(5:4, 6:4, 7:4)`*
 `a hz` | hertz | `a: any [except ratio]` | *converts `a` to a `freq`. shorthand for `freq(a)`*
 `a c` | cents | `a: any` | *converts `a` to a value in `cents`. shorthand for `cents(a)`*
