@@ -35,3 +35,15 @@ function | input type(s) | return type(s) | description
 `just()` | | |
 `closest()` | | |
 `closest()` | | |
+
+## Lists
+
+### List Mapping
+For many functions/operators, if a `list` is given as the first argument, that function will map to each element in the `list`:
+- `fn('(a, b, c))` will evaluate to `'( fn(a), fn(b), fn(c) )`.
+- For example, `freq('(#69, 440, 6900c))` yields `'(440hz, 440hz, 440hz)`.
+
+### Elementwise List Operations
+Some functions/operators can take multiple `lists` of the same size as input and apply the function across the `lists`:
+- `fn('(a1, a2, a3), '(b1, b2, b3))` will evaluate to `'( fn(a1,b1), fn(a2,b2), fn(a3,b3) )`.
+- For example, `ratio('(1, 2, 3), '(4, 5, 6))` yields `'(1:4, 2:5, 3:6)`.
