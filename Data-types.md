@@ -12,6 +12,6 @@ name | classification |creation | description
 #### `note` / `interval` classification 
 
 A xen type may be informally classified as a `note` or an `interval`, indicating whether the type is absolute or relative. Types `et` and `cents` have been designed to take on either role in different contexts. The main situation where this is important is during conversion from these types to `freq` (a `note` type) or `ratio` (an `interval` type). For example:
-- `#3.86` can be used represent 3.86 steps in 12-ET, and when converted to a `ratio` it will result in something near `5:4`. 
+- `#3.86` can be used represent a distance of 3.86 steps in 12-ET, and when converted to a `ratio` it will result in something near `5:4`. 
 - Converting from `et` to `freq`, on the other hand, treats the `et` as an absolute value, a `note`, such that `#69` has a value of `440hz` when converted to a `freq`. 
 - It goes without saying that converting between the strictly absolute `freq` and strictly relative `ratio` is ambiguous, therefore resulting in an error. In a way, `et` and `cents` bridge this gap.
