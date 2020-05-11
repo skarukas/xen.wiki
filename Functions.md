@@ -5,8 +5,9 @@ function | input type(s) | return type(s) | description
 ---|:---:|:---:|---|
 `ratio(a)` | `a: any [except freq]`| `ratio`| *converts `a` to a nearby integer `ratio`. if `a` is a `number`, returns `a:1`*
 `ratio(a, b)` | `a: number`, `b: number` | `ratio`| *constructs the `ratio` `a:b`. `a` and `b` must be positive.*
-`et(a)` | `a: any` | `et`| *converts `a` to an `et` with a base of 12*
-`et(a, b)` | `a: any`, `b: number` | `et`| *converts `a` to an `et` with a base of `b`. if `a` is a `number`, constructs the `et` `a#b`*
+`et(a)` | `a: any` | `et`| *converts `a` to an `et` with an equal division of the octave into 12 parts.*
+`et(a, b)` | `a: any`, `b: number` | `et`| *converts `a` to an `et` with an equal division of the octave into `b` parts. if `a` is a `number`, constructs the `et` `a#b`.*
+`et(a, b, c)` | `a: any`, `b: number`, `c: interval` | `et`| *converts `a` to an `et` with an equal division of the "octave" into `b` parts. `c` specifies the size of the octave.*
 `freq(a)` | `a: any [except ratio]`| `freq`| *converts `a` to a `freq`, treating `et` and `cents` as `notes` (absolute pitches)*
 `cents(a)` | `a: any` | `cents`| *converts `a` into `cents`*
 `number(a)` | `a: any`| `number`| *extracts a numeric value from `a`.* <ul><li>*`et`: its size in 12ET steps*</li><li>*`cents`: the number of cents*</li><li>*`freq`: the number of hertz*</li><li>*`ratio`: the numerator divided by the denominator*</li></ul>
