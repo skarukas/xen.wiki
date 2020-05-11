@@ -5,7 +5,7 @@ musical pitch structures within the context of "xenharmonic" microtonal theory. 
 ## Console
 The online [xen console](https://skarukas.github.io/xen/) includes the interpreter and can be used to evaluate expressions, like a sort of xenharmonic calculator.
 
-[More about the xen console](../Console-Commands)
+[More about the xen console](./Console-Commands)
 
 ## Data Types
 xen contains 6 main data types, with special syntax to identify them:
@@ -18,7 +18,7 @@ type | example
 `number` |  `1.10`
 `list`  |  `'(1, 2, 3, 4)`
 
-[More about data types](../Data-types)
+[More about data types](./Data-types)
 
 ## Operators
 Generally, math may be performed freely between all types
@@ -29,7 +29,7 @@ N.B. most operators work in pitch space. For example, adding
 intervals corresponds to "stacking" them, no matter if they
 are frequency `ratios` or `et` (equal-tempered) intervals.
 
-[More about operators](../Operators)
+[More about operators](./Operators)
 
 ## Functions
 The function `play()` may be used to play back notes, intervals,
@@ -41,4 +41,4 @@ finds the closest `et` intervals for a given `ratio` and the closest
 
 xen is case-insensitive.
 
-[More about built-in functions](../Functions)
+[More about built-in functions](./Functions)
