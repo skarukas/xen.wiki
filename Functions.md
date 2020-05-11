@@ -18,7 +18,8 @@ function | input type(s) | return type(s) | description
 ## mathematical functions
 function | input type(s) | return type(s) | description
 ---|:---:|:---:|---|
-`inverse(a)` | `a: any [except freq]` | `typeof a` | *turns an ascending `interval` into descending, and vice versa*
+`inverse(a)` | `a: any [except freq]` | `typeof a` | *turns an ascending `interval` into descending, and vice versa. same with positive and negative numbers.*
+`normalize(a)` | `a: interval` | `typeof a` | *transposes `a` so that it is between a unison and an octave*
 `random()` | | `number` | *generates a random number between 0 and 1.*
 `random(a)` | `a: number`| `list`| *generates a list of `a` random numbers between 0 and 1.*
 `round(a)` | `a: any` | `typeof a [or et]` | *rounds a value to the nearest integer:<ul><li>`et`: rounds the numerator</li><li>`cents`: rounds the number of cents</li><li>`freq`: rounds the frequency in hz</li><li>`ratio`: rounds to the closest `et` in base 12</li></ul>*
