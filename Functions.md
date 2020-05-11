@@ -32,13 +32,13 @@ also included are the functions `max`, `min`, `sin`, `cos`, `tan`, `asin`, `acos
 ## playback and analysis functions
 function | input type(s) | return type(s) | description
 ---|:---:|:---:|---|
-`play(...args)` | `args: any`| | *Only one argument is required, though any number of arguments may be passed in any order. `Lists` are "flattened", with elements treated as separate arguments.<ul><li>`freq` and `number`: plays back a certain frequency</li><li>`ratio`: plays back as an `interval` relative to the first argument of type `note` (or middle c, `261.63hz`, if none).</li><li>`et` and `cents`: if `< #15`, is treated as an `interval` like a `ratio`. Otherwise it's treated as a `note` and played back at its `freq` value</li><li>`waveshape`: determines the timbre</li></ul>*
+`play(...args)` | `args: any`| | *Only one argument is required, though any number of arguments may be passed **in any order**. `Lists` are "flattened", with elements treated as separate arguments.<ul><li>`freq` and `number`: plays back a certain frequency</li><li>`ratio`: plays back as an `interval` relative to the first argument of type `note` (or middle c, `261.63hz`, if none).</li><li>`et` and `cents`: if `< #15`, is treated as an `interval` like a `ratio`. Otherwise it's treated as a `note` and played back at its `freq` value</li><li>`waveshape`: determines the timbre</li></ul>*
 `approxpartials(...args)` | `args: any [except ratio]`| `'(freq, list<ratio>)`| *calculates the fundamental (as a `freq`) and the closest partials within `50c` (as a `list` of `ratios`) of the given arguments. input `lists` are flattened.*
 `simplify(a)` | `a: interval` | `ratio` | *makes `a` into a simpler `ratio` (lower denominator)*
 `simplify(a, b)` | `a: interval`, `b: interval`| `ratio`  | *makes `a` into a simpler `ratio` that is less than `b` away from it. if no such `ratio` exists, `a` will still be incrementally simplified.*
 `just(...args)` | `args: any` | `typeof args` | *justly tunes a pitch collection by rounding to partials that are less than `50c` away. like `approxpartials()`, but `just()` converts the result to the same type as the input.*
 `closest(a)` | `a: interval\|list` | `list` | *if `a` is a `ratio` returns a `list` of 5 nearby `et`'s, ordered by least error. if `a` is a `list` of `intervals`, returns a `list` of 5 `numbers` of `et` bases that best fit the input, ordered by least error. if `a` is an `et`, returns a `list` of 5 nearby `ratios` within `30c`, ordered by denominator.*
-`closest(a, b, c)` | `a: interval\|list`, `b: interval\|number`, `c: interval\|number` | `list` | *like `closest(a)`, but with arguments that specify the `interval` within which to search (defaults to `30c`) and the `number` of elements in the returned `list` (defaults to 5). they may be passed in either order.*
+`closest(a, b, c)` | `a: interval\|list`, `b: interval\|number`, `c: interval\|number` | `list` | *like `closest(a)`, but with arguments that specify the `interval` within which to search (defaults to `30c`) and the `number` of elements in the returned `list` (defaults to 5). they may be passed in **either order**.*
 
 ## Lists
 
