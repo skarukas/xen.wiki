@@ -3,7 +3,7 @@ command | description
 ---|---|
 `clear` | *clears the console screen. this only affects appearance, and previously defined variables are not erased*
 `help` | *displays an overview of the xen language, with the same information as `wiki/Home`*
-`#` | *converts the last returned value (stored in `ans`) to an `et`*
+`#` | *converts the last returned value to an `et`*
 `:` | *converts the last returned value to a `ratio`*
 `hz` | *converts the last returned value to a `freq`*
 `c` | *converts the last returned value to `cents`*
